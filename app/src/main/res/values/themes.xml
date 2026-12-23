@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DocView" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dv_primary</item>
+        <item name="colorOnPrimary">@color/dv_on_primary</item>
+        <item name="android:colorBackground">@color/dv_bg</item>
+        <item name="colorSurface">@color/dv_surface</item>
+        <item name="colorOnSurface">@color/dv_on_surface</item>
+        <item name="android:statusBarColor">@color/dv_surface</item>
+        <item name="android:navigationBarColor">@color/dv_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.DocView.Translucent" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

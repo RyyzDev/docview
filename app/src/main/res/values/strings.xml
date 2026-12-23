@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocView</string>
+    <string name="opening_document">Membuka dokumen…</string>
+    <string name="unsupported_format">Format file tidak didukung atau file rusak.</string>
+    <string name="read_error">Gagal membuka dokumen: %1$s</string>
+    <string name="password_title">Dokumen Dilindungi Sandi</string>
+    <string name="password_hint">Masukkan kata sandi</string>
+    <string name="password_wrong">Kata sandi salah. Coba lagi.</string>
+    <string name="password_open">Buka</string>
+    <string name="cancel">Batal</string>
+    <string name="search">Cari</string>
+    <string name="search_hint">Cari di dokumen…</string>
+    <string name="search_no_results">Tidak ditemukan</string>
+    <string name="search_count">%1$d / %2$d</string>
+    <string name="share">Bagikan</string>
+    <string name="print_pdf">Cetak / Simpan PDF</string>
+    <string name="paper_light">Kertas terang</string>
+    <string name="paper_dark">Kertas gelap</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Disalin</string>
+    <string name="fullscreen">Layar penuh</string>
+    <string name="exit_fullscreen">Keluar layar penuh</string>
+    <string name="slide_indicator">%1$d / %2$d</string>
+    <string name="choose_slide">Pilih Slide</string>
+    <string name="copy_slide_text">Salin teks slide</string>
+    <string name="empty_document">Dokumen kosong.</string>
+    <string name="no_file_uri">Tidak ada file yang dipilih.</string>
+    <string name="file_too_large">File terlalu besar untuk dibuka dengan aman.</string>
+    <string name="print_error">Gagal memulai cetak: %1$s</string>
+    <string name="share_error">Gagal membagikan file.</string>
+    <string name="encrypted_legacy_unsupported">Enkripsi pada format lama ini tidak didukung.</string>
+</resources>

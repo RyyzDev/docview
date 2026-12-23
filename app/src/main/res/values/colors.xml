@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dv_primary">#1F5E8C</color>
+    <color name="dv_on_primary">#FFFFFF</color>
+    <color name="dv_bg">#F2F3F5</color>
+    <color name="dv_surface">#FFFFFF</color>
+    <color name="dv_surface_alt">#E9EDF1</color>
+    <color name="dv_on_surface">#181C20</color>
+    <color name="dv_on_surface_muted">#5B6570</color>
+    <color name="dv_divider">#D3D9E0</color>
+    <color name="dv_accent_soft">#DCEBF6</color>
+    <color name="dv_grid_line">#D4D9DF</color>
+    <color name="dv_header_bg">#EDF0F3</color>
+    <color name="dv_header_text">#3E4650</color>
+    <color name="dv_selection_stroke">#1F5E8C</color>
+    <color name="dv_selection_fill">#221F5E8C</color>
+    <color name="dv_launcher_bg">#1F5E8C</color>
+</resources>
