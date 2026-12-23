@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -24,7 +25,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            val signingProps = java.util.Properties().apply {
+            val signingProps = Properties().apply {
                 val propFile = file("signing.properties")
                 if (propFile.exists()) propFile.inputStream().use { load(it) }
             }
